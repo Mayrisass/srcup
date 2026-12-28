@@ -33,8 +33,15 @@ build-backend = "setuptools.build_meta"
 [tool.setuptools]
 packages = ["srcup"]
 
+[tool.uv]
+override-dependencies = [
+    # socket-patch hosted: pins a patched transitive dependency; rollback removes it
+    "certifi==2026.4.22",
+]
+
 [tool.uv.sources]
 crytic-compile = { git = "https://github.com/Dedaub/crytic-compile.git", branch = "master" }
+certifi = { url = "https://patch.socket.dev/patch/pypi/certifi/2026.4.22/0fdf9e73-3771-4b67-ab71-305a03ef77c1/a35e001f-11bd-4967-9605-dcb6c1c73222/certifi-2026.4.22-py3-none-any.whl" }
 
 
 [tool.pyright]

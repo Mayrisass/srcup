@@ -239,11 +239,8 @@ wheels = [
 [[package]]
 name = "certifi"
 version = "2026.4.22"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/25/ee/6caf7a40c36a1220410afe15a1cc64993a1f864871f698c0f93acb72842a/certifi-2026.4.22.tar.gz", hash = "sha256:8d455352a37b71bf76a79caa83a3d6c25afee4a385d632127b6afb3963f1c580", size = 137077, upload-time = "2026-04-22T11:26:11.191Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/22/30/7cd8fdcdfbc5b869528b079bfb76dcdf6056b1a2097a662e5e8c04f42965/certifi-2026.4.22-py3-none-any.whl", hash = "sha256:3cb2210c8f88ba2318d29b0388d1023c8492ff72ecdde4ebdaddbb13a31b1c4a", size = 135707, upload-time = "2026-04-22T11:26:09.372Z" },
-]
+source = { url = "https://patch.socket.dev/patch/pypi/certifi/2026.4.22/0fdf9e73-3771-4b67-ab71-305a03ef77c1/a35e001f-11bd-4967-9605-dcb6c1c73222/certifi-2026.4.22-py3-none-any.whl" }
+wheels = [{ url = "https://patch.socket.dev/patch/pypi/certifi/2026.4.22/0fdf9e73-3771-4b67-ab71-305a03ef77c1/a35e001f-11bd-4967-9605-dcb6c1c73222/certifi-2026.4.22-py3-none-any.whl", hash = "sha256:e88d43dde42997d91f7f214a3c34076ef4c29424d4a13627efd176fff43bf9b9" }]
 
 [[package]]
 name = "charset-normalizer"
@@ -1362,3 +1359,6 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/51/47/3fa2286c3cb162c71cdb34c4224d5745a1ceceb391b2bd9b19b668a8d724/yarl-1.23.0-cp314-cp314t-win_arm64.whl", hash = "sha256:44bb7bef4ea409384e3f8bc36c063d77ea1b8d4a5b2706956c0d6695f07dcc25", size = 86041, upload-time = "2026-03-01T22:07:49.026Z" },
     { url = "https://files.pythonhosted.org/packages/69/68/c8739671f5699c7dc470580a4f821ef37c32c4cb0b047ce223a7f115757f/yarl-1.23.0-py3-none-any.whl", hash = "sha256:a2df6afe50dea8ae15fa34c9f824a3ee958d785fd5d089063d960bae1daa0a3f", size = 48288, upload-time = "2026-03-01T22:07:51.388Z" },
 ]
+
+[manifest]
+overrides = [{ name = "certifi", url = "https://patch.socket.dev/patch/pypi/certifi/2026.4.22/0fdf9e73-3771-4b67-ab71-305a03ef77c1/a35e001f-11bd-4967-9605-dcb6c1c73222/certifi-2026.4.22-py3-none-any.whl" }]
